@@ -9,7 +9,7 @@ inference: true
 
 # Stable Diffusion v1-5 Model Card
 
-### ⚠️ This repository is a mirror of the now deprecated `ruwnayml/stable-diffusion-v1-5`, this repository or oganization are not affiliated in any way with RunwayML.
+### ⚠️ This repository is a mirror of the now deprecated `ruwnayml/stable-diffusion-v1-5`, this repository or organization are not affiliated in any way with RunwayML.
 Modifications to the original model card are in <span style="color:crimson">red</span> or <span style="color:darkgreen">green</span>
 
 Stable Diffusion is a latent text-to-image diffusion model capable of generating photo-realistic images given any text input.
